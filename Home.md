@@ -1,2 +1,2 @@
 Welcome to the azure-webapp wiki!
-Testing webhooks!!!
+Activate webhooks.
